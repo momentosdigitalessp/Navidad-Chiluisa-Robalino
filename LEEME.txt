@@ -1,0 +1,17 @@
+UN ABRAZO EN NAVIDAD | Familia Chiluisa Robalino
+Momentos Digitales SP
+
+1. Extrae el ZIP.
+2. Abre esta carpeta en Visual Studio Code.
+3. Abre index.html con Live Server o directamente en Chrome.
+4. Toca el regalo y luego cada fotografía para descubrir los mensajes.
+
+Archivos: foto_principal.jpg (cocina), foto_dedicatoria.jpg (familia junto a la chimenea), noche-de-paz.mp3. El HTML incluye respaldo de las dos fotos y la música. Para sustituir fotos definitivamente, actualizar también sus respaldos en index.html.
+Cuenta regresiva: 1 de enero de 2027, medianoche local.
+Modelo independiente, no publicado en GitHub.
+
+Versión 3: en la última pantalla, pulsa ¡A celebrar! para lanzar fuegos artificiales visuales. Puedes repetirlo; la música y la cuenta regresiva continúan.
+
+PUBLICACIÓN: crear repositorio público Navidad-Chiluisa-Robalino en momentosdigitalessp. Subir todos los archivos de esta carpeta a la raíz. Settings > Pages > Deploy from a branch > main > / (root).
+URL prevista: https://momentosdigitalessp.github.io/Navidad-Chiluisa-Robalino/
+Portada Open Graph: portada.jpg (1200 x 630).
